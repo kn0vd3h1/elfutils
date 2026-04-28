@@ -1,3 +1,9 @@
+elfutils (0.191-1deepin4) unstable; urgency=medium
+
+  * Triggering auto-tag workflow.
+
+ -- Pwn Hunter <hunter@pwn.com>  Tue, 28 Apr 2026 12:00:00 +0000
+
 elfutils (0.191-1deepin3) unstable; urgency=medium
 
   * feat: add sw64 support.
@@ -1086,4 +1092,5 @@ elfutils (0.122-1) unstable; urgency=low
   * Initial release (Closes: #368248)
 
  -- Kurt Roeckx <kurt@roeckx.be>  Sun, 21 May 2006 15:03:01 +0000
+
 
